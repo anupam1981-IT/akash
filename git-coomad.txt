@@ -39,3 +39,16 @@ git commit -m "Commit Message"
 
 git push
 git push --set-upstream origin master
+
+
+####  create a file but it will not sit to master branch  ######
+
+create a new  branch
+---------------------
+new branch == day1Branch
+
+git checkout -b "day1Branch"                 ---   create a new branch
+
+git push --set-upstream origin day1Branch
+
+git checkout  "day1Branch"                        -----  sswitch from on branch two other
