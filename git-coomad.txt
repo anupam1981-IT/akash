@@ -1,0 +1,40 @@
+
+
+
+
+
+
+
+
+
+
+
+
+ ################# Git configuration ##########
+
+git config --global user.name "anupam1981-IT"
+git config --global user.email "anupam.majumdar1981@gmail.com"
+
+git config --global color.ui auto
+
+### Mandatory Command ###
+
+git init
+git remote add origin https:// 
+
+
+####  pull the source code from github  ####
+
+git pull origin main
+git status
+
+
+#### adding the staging file to main branch ####
+
+git add .    (it means all)
+git add (filename)            specific file 
+git commit -m "Commit Message"
+
+###  push the file to main github repo ####
+
+git push
